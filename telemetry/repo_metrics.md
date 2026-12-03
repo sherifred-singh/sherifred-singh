@@ -1,29 +1,29 @@
 # 📊 Embedded Portfolio Metrics & Language Footprint
 
-**Audit Timestamp:** `26-Nov-2026 06:11:06 PM IST` (`2026-11-26 12:41:06 UTC`)
+**Audit Timestamp:** `03-Dec-2026 07:55:46 AM IST` (`2026-12-03 02:25:46 UTC`)
 - **Public Repositories:** `22` (`19` project repos)
 - **Followers / Following:** `2` / `11`
-- **Total Stars / Forks:** `3` ⭐ / `3` 🍴
-- **Tracked Codebase Size:** `4,765 KB`
+- **Total Stars / Forks:** `4` ⭐ / `4` 🍴
+- **Tracked Codebase Size:** `4,777 KB`
 
 ## 💻 Language Distribution
 
 | Primary Language | Repositories | Footprint (KB) |
 | :--- | :---: | :---: |
 | `C` | 15 | 4,126 |
-| `Python` | 3 | 208 |
+| `Python` | 3 | 220 |
 | `HTML` | 1 | 431 |
 
 ## 🚀 Most Recently Updated Repositories
 
 | Repository | Language | Size (KB) | Stars | Forks | Last Push (UTC) |
 | :--- | :--- | :---: | :---: | :---: | :--- |
-| [`c-programming-interview-preparation`](https://github.com/sherifred-singh/c-programming-interview-preparation) | Python | 167 | 1 | 0 | `2026-11-07T10:30:05Z` |
+| [`c-programming-interview-preparation`](https://github.com/sherifred-singh/c-programming-interview-preparation) | Python | 178 | 1 | 0 | `2026-12-01T21:40:08Z` |
+| [`leetcode-solutions`](https://github.com/sherifred-singh/leetcode-solutions) | Python | 20 | 0 | 0 | `2026-12-01T09:45:22Z` |
 | [`stm32-dsp-vibration-spectral-analyzer`](https://github.com/sherifred-singh/stm32-dsp-vibration-spectral-analyzer) | C | 34 | 0 | 0 | `2026-11-04T04:18:09Z` |
-| [`leetcode-solutions`](https://github.com/sherifred-singh/leetcode-solutions) | Python | 19 | 0 | 0 | `2026-11-02T05:09:28Z` |
 | [`smart-industrial-disinfection-controller`](https://github.com/sherifred-singh/smart-industrial-disinfection-controller) | C | 90 | 0 | 0 | `2026-10-23T05:31:12Z` |
 | [`embedded-nvm-fault-logger`](https://github.com/sherifred-singh/embedded-nvm-fault-logger) | C | 11 | 0 | 0 | `2026-10-15T06:17:14Z` |
-| [`stm32-automotive-uds-isotp-node`](https://github.com/sherifred-singh/stm32-automotive-uds-isotp-node) | C | 53 | 0 | 0 | `2026-10-15T04:42:32Z` |
+| [`stm32-automotive-uds-isotp-node`](https://github.com/sherifred-singh/stm32-automotive-uds-isotp-node) | C | 53 | 1 | 1 | `2026-10-15T04:42:32Z` |
 | [`automotive-tft-cluster`](https://github.com/sherifred-singh/automotive-tft-cluster) | C | 1,664 | 1 | 2 | `2026-10-15T04:38:58Z` |
 | [`linux-telemetry-char-driver`](https://github.com/sherifred-singh/linux-telemetry-char-driver) | C | 36 | 0 | 0 | `2026-10-15T04:34:29Z` |
 | [`embedded-software-timer`](https://github.com/sherifred-singh/embedded-software-timer) | C | 6 | 0 | 0 | `2026-10-15T04:31:28Z` |
