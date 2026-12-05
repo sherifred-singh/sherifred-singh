@@ -1,6 +1,6 @@
 # 🔧 CI Workflow Actions & Embedded Build Toolchain Audit
 
-**Audit Timestamp:** `05-Dec-2026 01:24:02 AM IST` (`2026-12-04 19:54:02 UTC`)
+**Audit Timestamp:** `05-Dec-2026 05:32:02 PM IST` (`2026-12-05 12:02:02 UTC`)
 - **Workflow Files Inspected:** `17`
 - **Legacy Action Version Flags (`@v1/@v2/@v3`):** `1`
 
