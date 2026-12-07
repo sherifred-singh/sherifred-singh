@@ -18,7 +18,7 @@
 
 Senior Embedded Systems Engineer with **6.7+ years of production experience** delivering deterministic, safety-critical firmware across automotive diagnostics, industrial automation, and edge telemetry domains.
 
-* **Architecture & Firmwares:** Specialized in register-level **Embedded C (C99/C11)** on **ARM Cortex-M4 (STM32F446RE @ 180 MHz)** and **Microchip PIC18**, deterministic non-blocking multi-rate superloops, zero-dynamic-heap architectures, and FreeRTOS multi-threading.
+* **Architecture & Firmware:** Specialized in register-level **Embedded C (C99/C11)** on **ARM Cortex-M4 (STM32F446RE @ 180 MHz)** and **Microchip PIC18**, deterministic non-blocking multi-rate superloops, zero-dynamic-heap architectures, and FreeRTOS multi-threading.
 * **Automotive In-Vehicle Networking:** Comprehensive implementation of **CAN 2.0B / CAN-FD**, **ISO 14229-1 (UDS)** diagnostic servers, **ISO 15765-2 (DoCAN)** transport layer segmentation, and hardware bxCAN filtering.
 * **Signal Processing & Systems:** Edge DSP algorithms (**1024-Point Real FFT on Cortex-M4 hardware FPU**), dual-slot fail-safe **In-Application Programming (IAP) Bootloaders**, and **Python-based automated Hardware-in-the-Loop (HIL) test suites (pytest)**.
 * **Industrial Deployment Track Record:** Proven track record spanning 4.7+ YOE in production firmware design and 2.0 YOE in hardware bring-up, PCB fault isolation, and bench verification using oscilloscopes and logic analyzers.
@@ -114,7 +114,7 @@ Senior Embedded Systems Engineer with **6.7+ years of production experience** de
 
 ## 📂 Core Firmware Modules & Driver Architecture (Open Source)
 
-* 📘 **[c-programming-interview-preparation](https://github.com/sherifred-singh/c-programming-interview-preparation)** — 30-Day Master Embedded C Interview & Architecture Suite (Bitwise macros, memory alignment, pointer scaling, volatile rules, and RTOS mechanics).
+* 📘 **[c-programming-interview-preparation](https://github.com/sherifred-singh/c-programming-interview-preparation)** — 30-Day Master Embedded C Interview & Architecture Suite (Days 1–22 Complete: bitwise macros, memory alignment, pointer scaling, volatile rules, and RTOS mechanics).
 * ⭐ **[embedded-c-ring-buffer](https://github.com/sherifred-singh/embedded-c-ring-buffer)** — Lock-free, thread-safe FIFO circular ring buffer in C99 for UART/SPI ISR-to-main communication.
 * ⭐ **[embedded-fsm-engine](https://github.com/sherifred-singh/embedded-fsm-engine)** — Table-driven Finite State Machine (FSM) framework with an Automatic Transfer Switch (ATS) industrial model.
 * ⭐ **[embedded-software-timer](https://github.com/sherifred-singh/embedded-software-timer)** — Deterministic software timer service with delta-tick queue management and sub-millisecond precision.
