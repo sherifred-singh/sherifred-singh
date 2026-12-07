@@ -1,24 +1,24 @@
 # 📊 Embedded Portfolio Metrics & Language Footprint
 
-**Audit Timestamp:** `03-Dec-2026 07:55:46 AM IST` (`2026-12-03 02:25:46 UTC`)
+**Audit Timestamp:** `07-Dec-2026 10:08:18 AM IST` (`2026-12-07 04:38:18 UTC`)
 - **Public Repositories:** `22` (`19` project repos)
 - **Followers / Following:** `2` / `11`
 - **Total Stars / Forks:** `4` ⭐ / `4` 🍴
-- **Tracked Codebase Size:** `4,777 KB`
+- **Tracked Codebase Size:** `4,816 KB`
 
 ## 💻 Language Distribution
 
 | Primary Language | Repositories | Footprint (KB) |
 | :--- | :---: | :---: |
 | `C` | 15 | 4,126 |
-| `Python` | 3 | 220 |
+| `Python` | 3 | 259 |
 | `HTML` | 1 | 431 |
 
 ## 🚀 Most Recently Updated Repositories
 
 | Repository | Language | Size (KB) | Stars | Forks | Last Push (UTC) |
 | :--- | :--- | :---: | :---: | :---: | :--- |
-| [`c-programming-interview-preparation`](https://github.com/sherifred-singh/c-programming-interview-preparation) | Python | 178 | 1 | 0 | `2026-12-01T21:40:08Z` |
+| [`c-programming-interview-preparation`](https://github.com/sherifred-singh/c-programming-interview-preparation) | Python | 217 | 1 | 0 | `2026-12-06T12:17:24Z` |
 | [`leetcode-solutions`](https://github.com/sherifred-singh/leetcode-solutions) | Python | 20 | 0 | 0 | `2026-12-01T09:45:22Z` |
 | [`stm32-dsp-vibration-spectral-analyzer`](https://github.com/sherifred-singh/stm32-dsp-vibration-spectral-analyzer) | C | 34 | 0 | 0 | `2026-11-04T04:18:09Z` |
 | [`smart-industrial-disinfection-controller`](https://github.com/sherifred-singh/smart-industrial-disinfection-controller) | C | 90 | 0 | 0 | `2026-10-23T05:31:12Z` |
