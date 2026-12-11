@@ -1,12 +1,14 @@
 # 🔧 CI Workflow Actions & Embedded Build Toolchain Audit
 
-**Audit Timestamp:** `07-Dec-2026 10:08:18 AM IST` (`2026-12-07 04:38:18 UTC`)
-- **Workflow Files Inspected:** `17`
+**Audit Timestamp:** `12-Dec-2026 01:11:07 AM IST` (`2026-12-11 19:41:07 UTC`)
+- **Workflow Files Inspected:** `19`
 - **Legacy Action Version Flags (`@v1/@v2/@v3`):** `1`
 
 | Repository | Workflow File | Runner | Detected Toolchains | Audit |
 | :--- | :--- | :--- | :--- | :--- |
 | [`automotive-tft-cluster`](https://github.com/sherifred-singh/automotive-tft-cluster) | `ci.yml` | `ubuntu-latest` | `cppcheck, gcc, make` | ⚠️ Update actions/checkout@v3 |
+| [`baremetal-raw-sd-spi-driver`](https://github.com/sherifred-singh/baremetal-raw-sd-spi-driver) | `None` | `N/A` | `N/A` | ℹ️ No workflow files |
+| [`beaglebone-black-embedded-linux-suite`](https://github.com/sherifred-singh/beaglebone-black-embedded-linux-suite) | `None` | `N/A` | `N/A` | ℹ️ No workflow files |
 | [`embedded-c-ring-buffer`](https://github.com/sherifred-singh/embedded-c-ring-buffer) | `c-build.yml` | `ubuntu-latest` | `gcc, make` | ✅ Modern actions |
 | [`embedded-c-ring-buffer`](https://github.com/sherifred-singh/embedded-c-ring-buffer) | `ci.yml` | `ubuntu-latest` | `gcc, make` | ✅ Modern actions |
 | [`embedded-fsm-engine`](https://github.com/sherifred-singh/embedded-fsm-engine) | `ci.yml` | `ubuntu-latest` | `gcc, make` | ✅ Modern actions |
