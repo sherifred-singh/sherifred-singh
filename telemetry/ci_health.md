@@ -1,13 +1,15 @@
 # 🛡️ Embedded Firmware Live CI Health Audit
 
-**Audit Timestamp:** `09-Dec-2026 10:21:35 PM IST` (`2026-12-09 16:51:35 UTC`)
-- **Embedded Repositories Audited:** `16`
+**Audit Timestamp:** `16-Dec-2026 04:44:09 AM IST` (`2026-12-15 23:14:09 UTC`)
+- **Embedded Repositories Audited:** `18`
 - **CI-Enabled Repositories:** `16`
 - **Passing / Failing:** `16 passing` / `0 failing` (`100.0%`)
 
 | Repository | Language | Workflow | Latest Run (UTC) | Status |
 | :--- | :--- | :--- | :--- | :--- |
 | [`automotive-tft-cluster`](https://github.com/sherifred-singh/automotive-tft-cluster) | C | Embedded C CI & Static Analysis | `2026-10-15T04:39:01Z` | [✅ `SUCCESS`](https://github.com/sherifred-singh/automotive-tft-cluster/actions/runs/38682569824) |
+| [`baremetal-raw-sd-spi-driver`](https://github.com/sherifred-singh/baremetal-raw-sd-spi-driver) | C | N/A | `N/A` | [⚠️ `NO_WORKFLOW_RUNS`](https://github.com/sherifred-singh/baremetal-raw-sd-spi-driver) |
+| [`beaglebone-black-embedded-linux-suite`](https://github.com/sherifred-singh/beaglebone-black-embedded-linux-suite) | C | N/A | `N/A` | [⚠️ `NO_WORKFLOW_RUNS`](https://github.com/sherifred-singh/beaglebone-black-embedded-linux-suite) |
 | [`embedded-c-ring-buffer`](https://github.com/sherifred-singh/embedded-c-ring-buffer) | C | C/C++ CI Pipeline | `2026-10-13T10:33:34Z` | [✅ `SUCCESS`](https://github.com/sherifred-singh/embedded-c-ring-buffer/actions/runs/38384185302) |
 | [`embedded-fsm-engine`](https://github.com/sherifred-singh/embedded-fsm-engine) | C | C/C++ FSM CI Pipeline | `2026-10-13T10:33:37Z` | [✅ `SUCCESS`](https://github.com/sherifred-singh/embedded-fsm-engine/actions/runs/38384191299) |
 | [`embedded-nvm-fault-logger`](https://github.com/sherifred-singh/embedded-nvm-fault-logger) | C | NVM Fault Logger CI & Unit Test Suite | `2026-10-15T06:17:16Z` | [✅ `SUCCESS`](https://github.com/sherifred-singh/embedded-nvm-fault-logger/actions/runs/38691517839) |
@@ -22,7 +24,7 @@
 | [`stm32-dsp-vibration-spectral-analyzer`](https://github.com/sherifred-singh/stm32-dsp-vibration-spectral-analyzer) | C | C/C++ CI Test Suite & ARM Build | `2026-11-04T04:18:12Z` | [✅ `SUCCESS`](https://github.com/sherifred-singh/stm32-dsp-vibration-spectral-analyzer/actions/runs/41772373688) |
 | [`stm32-esp32-industrial-edge-controller`](https://github.com/sherifred-singh/stm32-esp32-industrial-edge-controller) | C | CI Automated Protocol & Firmware Verification | `2026-10-13T06:19:34Z` | [✅ `SUCCESS`](https://github.com/sherifred-singh/stm32-esp32-industrial-edge-controller/actions/runs/38356065080) |
 | [`stm32-failsafe-iap-bootloader`](https://github.com/sherifred-singh/stm32-failsafe-iap-bootloader) | C | CI Bootloader Verification Suite | `2026-10-13T10:32:49Z` | [✅ `SUCCESS`](https://github.com/sherifred-singh/stm32-failsafe-iap-bootloader/actions/runs/38384100227) |
-| [`stm32-freertos-sensor-hub`](https://github.com/sherifred-singh/stm32-freertos-sensor-hub) | C | C/C++ FreeRTOS Sensor Hub CI | `2026-09-11T12:20:18Z` | [✅ `SUCCESS`](https://github.com/sherifred-singh/stm32-freertos-sensor-hub/actions/runs/34598396822) |
+| [`stm32-freertos-sensor-hub`](https://github.com/sherifred-singh/stm32-freertos-sensor-hub) | C | C/C++ FreeRTOS Sensor Hub CI | `2026-12-11T10:36:58Z` | [✅ `SUCCESS`](https://github.com/sherifred-singh/stm32-freertos-sensor-hub/actions/runs/48765332720) |
 
 ---
 *Generated dynamically from GitHub Actions REST API (`/actions/runs`).*
