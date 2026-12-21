@@ -1,21 +1,15 @@
-name: 7-Day Embedded Ecosystem Audit & Smart Streak Keeper
+name: Embedded Ecosystem Telemetry Audit
 
 on:
   schedule:
-    # Morning Check: 03:17 UTC = 08:47 AM IST
+    # Daily scheduled portfolio & CI audit (03:17 UTC)
     - cron: '17 3 * * *'
-    # Evening Backup: 11:43 UTC = 05:13 PM IST
-    - cron: '43 11 * * *'
   workflow_dispatch:
     inputs:
       day:
         description: 'Cycle day override (1..7, or auto)'
         required: false
         default: 'auto'
-      commits:
-        description: 'Number of commits override (1..5, or random)'
-        required: false
-        default: 'random'
 
 permissions:
   contents: write
@@ -39,7 +33,7 @@ jobs:
           git config --global user.name "Sherifred singh"
           git config --global user.email "ssherifred@gmail.com"
 
-      - name: Run Rotating Ecosystem Audit (Randomized 1-5 Commits)
+      - name: Run Ecosystem Audit
         run: |
           ARGS="--commit-and-push"
           if [ "${{ github.event_name }}" = "schedule" ]; then
@@ -47,8 +41,5 @@ jobs:
           fi
           if [ "${{ inputs.day }}" != "auto" ] && [ -n "${{ inputs.day }}" ]; then
             ARGS="$ARGS --day ${{ inputs.day }}"
-          fi
-          if [ "${{ inputs.commits }}" != "random" ] && [ -n "${{ inputs.commits }}" ]; then
-            ARGS="$ARGS --commits ${{ inputs.commits }}"
           fi
           python scripts/update_telemetry.py $ARGS
