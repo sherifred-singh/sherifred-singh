@@ -2,26 +2,26 @@
   "engineer": "Sherifred Singh",
   "profile": "https://github.com/sherifred-singh",
   "domain": "Automotive & Safety-Critical Embedded Firmware",
-  "last_sync_utc": "2026-12-20 09:27:17 UTC",
-  "last_sync_ist": "2026-12-20 02:57:17 PM IST",
-  "status": "ALL CI WORKFLOWS PASSING",
+  "last_sync_utc": "2026-12-22 10:16:47 UTC",
+  "last_sync_ist": "2026-12-22 03:46:47 PM IST",
+  "status": "1 FAILING CI WORKFLOW(S)",
   "streak_shield_active": true,
   "metrics": {
     "total_repositories": 18,
     "ci_enabled_repositories": 16,
-    "passing_ci_runs": 16,
-    "failing_ci_runs": 0,
+    "passing_ci_runs": 15,
+    "failing_ci_runs": 1,
     "repositories_without_ci": 2,
-    "ci_health_rate": "100.0%"
+    "ci_health_rate": "93.8%"
   },
   "monitored_repositories": [
     {
       "name": "automotive-tft-cluster",
       "language": "C",
       "workflow": "Embedded C CI & Static Analysis",
-      "status": "SUCCESS",
-      "last_run_utc": "2026-10-15T04:39:01Z",
-      "run_url": "https://github.com/sherifred-singh/automotive-tft-cluster/actions/runs/38682569824"
+      "status": "FAILURE",
+      "last_run_utc": "2026-12-21T05:40:52Z",
+      "run_url": "https://github.com/sherifred-singh/automotive-tft-cluster/actions/runs/50737076363"
     },
     {
       "name": "baremetal-raw-sd-spi-driver",
@@ -44,16 +44,16 @@
       "language": "C",
       "workflow": "C/C++ CI Pipeline",
       "status": "SUCCESS",
-      "last_run_utc": "2026-10-13T10:33:34Z",
-      "run_url": "https://github.com/sherifred-singh/embedded-c-ring-buffer/actions/runs/38384185302"
+      "last_run_utc": "2026-12-21T05:39:40Z",
+      "run_url": "https://github.com/sherifred-singh/embedded-c-ring-buffer/actions/runs/50736917844"
     },
     {
       "name": "embedded-fsm-engine",
       "language": "C",
       "workflow": "C/C++ FSM CI Pipeline",
       "status": "SUCCESS",
-      "last_run_utc": "2026-10-13T10:33:37Z",
-      "run_url": "https://github.com/sherifred-singh/embedded-fsm-engine/actions/runs/38384191299"
+      "last_run_utc": "2026-12-21T05:39:47Z",
+      "run_url": "https://github.com/sherifred-singh/embedded-fsm-engine/actions/runs/50736932126"
     },
     {
       "name": "embedded-nvm-fault-logger",
@@ -68,40 +68,40 @@
       "language": "C",
       "workflow": "C/C++ Software Timer CI",
       "status": "SUCCESS",
-      "last_run_utc": "2026-10-15T04:31:31Z",
-      "run_url": "https://github.com/sherifred-singh/embedded-software-timer/actions/runs/38681914615"
+      "last_run_utc": "2026-12-21T05:40:31Z",
+      "run_url": "https://github.com/sherifred-singh/embedded-software-timer/actions/runs/50737031915"
     },
     {
       "name": "industrial-sensor-hal",
       "language": "C",
       "workflow": "C/C++ Sensor HAL CI",
       "status": "SUCCESS",
-      "last_run_utc": "2026-09-12T04:28:30Z",
-      "run_url": "https://github.com/sherifred-singh/industrial-sensor-hal/actions/runs/34673090028"
+      "last_run_utc": "2026-12-21T05:40:01Z",
+      "run_url": "https://github.com/sherifred-singh/industrial-sensor-hal/actions/runs/50736962313"
     },
     {
       "name": "linux-telemetry-char-driver",
       "language": "C",
       "workflow": "Linux Kernel Driver CI & Verification Suite",
       "status": "SUCCESS",
-      "last_run_utc": "2026-10-15T04:34:31Z",
-      "run_url": "https://github.com/sherifred-singh/linux-telemetry-char-driver/actions/runs/38682181726"
+      "last_run_utc": "2026-12-21T05:40:45Z",
+      "run_url": "https://github.com/sherifred-singh/linux-telemetry-char-driver/actions/runs/50737061226"
     },
     {
       "name": "modbus-rtu-slave-c",
       "language": "C",
       "workflow": "C/C++ Modbus CI",
       "status": "SUCCESS",
-      "last_run_utc": "2026-10-13T10:33:40Z",
-      "run_url": "https://github.com/sherifred-singh/modbus-rtu-slave-c/actions/runs/38384198080"
+      "last_run_utc": "2026-12-21T05:40:24Z",
+      "run_url": "https://github.com/sherifred-singh/modbus-rtu-slave-c/actions/runs/50737017157"
     },
     {
       "name": "pytest-bms-diagnostic-framework",
       "language": "Python",
       "workflow": "EV BMS Test Automation Suite",
       "status": "SUCCESS",
-      "last_run_utc": "2026-10-14T06:16:50Z",
-      "run_url": "https://github.com/sherifred-singh/pytest-bms-diagnostic-framework/actions/runs/38521284571"
+      "last_run_utc": "2026-12-21T05:39:23Z",
+      "run_url": "https://github.com/sherifred-singh/pytest-bms-diagnostic-framework/actions/runs/50736883377"
     },
     {
       "name": "smart-industrial-disinfection-controller",
@@ -124,8 +124,8 @@
       "language": "C",
       "workflow": "Build & Test Firmware",
       "status": "SUCCESS",
-      "last_run_utc": "2026-10-15T04:13:11Z",
-      "run_url": "https://github.com/sherifred-singh/stm32-can-telemetry-prototype/actions/runs/38680315553"
+      "last_run_utc": "2026-12-21T05:40:38Z",
+      "run_url": "https://github.com/sherifred-singh/stm32-can-telemetry-prototype/actions/runs/50737047163"
     },
     {
       "name": "stm32-dsp-vibration-spectral-analyzer",
@@ -148,16 +148,16 @@
       "language": "C",
       "workflow": "CI Bootloader Verification Suite",
       "status": "SUCCESS",
-      "last_run_utc": "2026-10-13T10:32:49Z",
-      "run_url": "https://github.com/sherifred-singh/stm32-failsafe-iap-bootloader/actions/runs/38384100227"
+      "last_run_utc": "2026-12-21T05:40:59Z",
+      "run_url": "https://github.com/sherifred-singh/stm32-failsafe-iap-bootloader/actions/runs/50737090581"
     },
     {
       "name": "stm32-freertos-sensor-hub",
       "language": "C",
       "workflow": "C/C++ FreeRTOS Sensor Hub CI",
       "status": "SUCCESS",
-      "last_run_utc": "2026-12-11T10:36:58Z",
-      "run_url": "https://github.com/sherifred-singh/stm32-freertos-sensor-hub/actions/runs/48765332720"
+      "last_run_utc": "2026-12-21T05:39:54Z",
+      "run_url": "https://github.com/sherifred-singh/stm32-freertos-sensor-hub/actions/runs/50736946981"
     }
   ]
 }
