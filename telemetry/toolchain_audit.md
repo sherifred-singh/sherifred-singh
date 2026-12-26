@@ -1,6 +1,6 @@
 # 🔧 CI Workflow Actions & Embedded Build Toolchain Audit
 
-**Audit Timestamp:** `23-Dec-2026 04:48:08 PM IST` (`2026-12-23 11:18:08 UTC`)
+**Audit Timestamp:** `26-Dec-2026 03:32:31 PM IST` (`2026-12-26 10:02:31 UTC`)
 - **Workflow Files Inspected:** `19`
 - **Legacy Action Version Flags (`@v1/@v2/@v3`):** `0`
 
@@ -9,8 +9,8 @@
 | [`automotive-tft-cluster`](https://github.com/sherifred-singh/automotive-tft-cluster) | `ci.yml` | `ubuntu-latest` | `cppcheck, gcc, make` | ✅ Modern actions |
 | [`baremetal-raw-sd-spi-driver`](https://github.com/sherifred-singh/baremetal-raw-sd-spi-driver) | `None` | `N/A` | `N/A` | ℹ️ No workflow files |
 | [`beaglebone-black-embedded-linux-suite`](https://github.com/sherifred-singh/beaglebone-black-embedded-linux-suite) | `None` | `N/A` | `N/A` | ℹ️ No workflow files |
-| [`embedded-c-ring-buffer`](https://github.com/sherifred-singh/embedded-c-ring-buffer) | `c-build.yml` | `ubuntu-latest` | `gcc, make` | ✅ Modern actions |
 | [`embedded-c-ring-buffer`](https://github.com/sherifred-singh/embedded-c-ring-buffer) | `ci.yml` | `ubuntu-latest` | `gcc, make` | ✅ Modern actions |
+| [`embedded-c-ring-buffer`](https://github.com/sherifred-singh/embedded-c-ring-buffer) | `c-build.yml` | `ubuntu-latest` | `gcc, make` | ✅ Modern actions |
 | [`embedded-fsm-engine`](https://github.com/sherifred-singh/embedded-fsm-engine) | `ci.yml` | `ubuntu-latest` | `gcc, make` | ✅ Modern actions |
 | [`embedded-nvm-fault-logger`](https://github.com/sherifred-singh/embedded-nvm-fault-logger) | `ci.yml` | `ubuntu-latest` | `cppcheck, gcc, make` | ✅ Modern actions |
 | [`embedded-software-timer`](https://github.com/sherifred-singh/embedded-software-timer) | `ci.yml` | `ubuntu-latest` | `gcc, make` | ✅ Modern actions |
