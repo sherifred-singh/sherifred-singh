@@ -2,17 +2,17 @@
   "engineer": "Sherifred Singh",
   "profile": "https://github.com/sherifred-singh",
   "domain": "Automotive & Safety-Critical Embedded Firmware",
-  "last_sync_utc": "2026-12-29 11:00:22 UTC",
-  "last_sync_ist": "2026-12-29 04:30:22 PM IST",
-  "status": "1 FAILING CI WORKFLOW(S)",
+  "last_sync_utc": "2026-12-30 10:47:42 UTC",
+  "last_sync_ist": "2026-12-30 04:17:42 PM IST",
+  "status": "2 FAILING CI WORKFLOW(S)",
   "streak_shield_active": true,
   "metrics": {
-    "total_repositories": 18,
-    "ci_enabled_repositories": 16,
-    "passing_ci_runs": 15,
-    "failing_ci_runs": 1,
-    "repositories_without_ci": 2,
-    "ci_health_rate": "93.8%"
+    "total_repositories": 21,
+    "ci_enabled_repositories": 21,
+    "passing_ci_runs": 19,
+    "failing_ci_runs": 2,
+    "repositories_without_ci": 0,
+    "ci_health_rate": "90.5%"
   },
   "monitored_repositories": [
     {
@@ -26,18 +26,26 @@
     {
       "name": "baremetal-raw-sd-spi-driver",
       "language": "C",
-      "workflow": "N/A",
-      "status": "NO_WORKFLOW_RUNS",
-      "last_run_utc": "N/A",
-      "run_url": "https://github.com/sherifred-singh/baremetal-raw-sd-spi-driver"
+      "workflow": "Bare-Metal SD SPI Driver CI",
+      "status": "SUCCESS",
+      "last_run_utc": "2026-12-30T10:01:29Z",
+      "run_url": "https://github.com/sherifred-singh/baremetal-raw-sd-spi-driver/actions/runs/52726591442"
+    },
+    {
+      "name": "bbb-industrial-modbus-mqtt-gateway",
+      "language": "C",
+      "workflow": "Embedded Linux Edge Gateway CI",
+      "status": "SUCCESS",
+      "last_run_utc": "2026-12-30T10:01:13Z",
+      "run_url": "https://github.com/sherifred-singh/bbb-industrial-modbus-mqtt-gateway/actions/runs/52726544229"
     },
     {
       "name": "beaglebone-black-embedded-linux-suite",
       "language": "C",
-      "workflow": "N/A",
-      "status": "NO_WORKFLOW_RUNS",
-      "last_run_utc": "N/A",
-      "run_url": "https://github.com/sherifred-singh/beaglebone-black-embedded-linux-suite"
+      "workflow": "BeagleBone Black Embedded Linux CI",
+      "status": "FAILURE",
+      "last_run_utc": "2026-12-30T10:01:32Z",
+      "run_url": "https://github.com/sherifred-singh/beaglebone-black-embedded-linux-suite/actions/runs/52726600111"
     },
     {
       "name": "embedded-c-ring-buffer",
@@ -60,8 +68,8 @@
       "language": "C",
       "workflow": "NVM Fault Logger CI & Unit Test Suite",
       "status": "SUCCESS",
-      "last_run_utc": "2026-10-15T06:17:16Z",
-      "run_url": "https://github.com/sherifred-singh/embedded-nvm-fault-logger/actions/runs/38691517839"
+      "last_run_utc": "2026-12-30T10:01:31Z",
+      "run_url": "https://github.com/sherifred-singh/embedded-nvm-fault-logger/actions/runs/52726598379"
     },
     {
       "name": "embedded-software-timer",
@@ -158,6 +166,22 @@
       "status": "SUCCESS",
       "last_run_utc": "2026-12-21T05:39:54Z",
       "run_url": "https://github.com/sherifred-singh/stm32-freertos-sensor-hub/actions/runs/50736946981"
+    },
+    {
+      "name": "stm32f446re-can-dual-ecu-diagnostics",
+      "language": "C",
+      "workflow": "STM32F446RE Dual-Node CAN ECU CI",
+      "status": "SUCCESS",
+      "last_run_utc": "2026-12-30T10:01:28Z",
+      "run_url": "https://github.com/sherifred-singh/stm32f446re-can-dual-ecu-diagnostics/actions/runs/52726587528"
+    },
+    {
+      "name": "stm32f446re-freertos-pump-controller",
+      "language": "C",
+      "workflow": "STM32F446RE FreeRTOS Pump Controller CI",
+      "status": "SUCCESS",
+      "last_run_utc": "2026-12-30T10:01:20Z",
+      "run_url": "https://github.com/sherifred-singh/stm32f446re-freertos-pump-controller/actions/runs/52726566603"
     }
   ]
 }
