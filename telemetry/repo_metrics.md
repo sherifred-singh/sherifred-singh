@@ -1,16 +1,16 @@
 # 📊 Embedded Portfolio Metrics & Language Footprint
 
-**Audit Timestamp:** `24-Dec-2026 03:55:51 PM IST` (`2026-12-24 10:25:51 UTC`)
-- **Public Repositories:** `24` (`21` project repos)
+**Audit Timestamp:** `31-Dec-2026 04:28:34 PM IST` (`2026-12-31 10:58:34 UTC`)
+- **Public Repositories:** `27` (`24` project repos)
 - **Followers / Following:** `3` / `11`
 - **Total Stars / Forks:** `5` ⭐ / `4` 🍴
-- **Tracked Codebase Size:** `5,178 KB`
+- **Tracked Codebase Size:** `8,456 KB`
 
 ## 💻 Language Distribution
 
 | Primary Language | Repositories | Footprint (KB) |
 | :--- | :---: | :---: |
-| `C` | 18 | 4,530 |
+| `C` | 21 | 7,808 |
 | `Python` | 2 | 44 |
 | `HTML` | 1 | 604 |
 
@@ -18,6 +18,13 @@
 
 | Repository | Language | Size (KB) | Stars | Forks | Last Push (UTC) |
 | :--- | :--- | :---: | :---: | :---: | :--- |
+| [`leetcode-solutions`](https://github.com/sherifred-singh/leetcode-solutions) | Python | 21 | 0 | 0 | `2026-12-30T10:01:32Z` |
+| [`embedded-nvm-fault-logger`](https://github.com/sherifred-singh/embedded-nvm-fault-logger) | C | 11 | 0 | 0 | `2026-12-30T10:01:29Z` |
+| [`beaglebone-black-embedded-linux-suite`](https://github.com/sherifred-singh/beaglebone-black-embedded-linux-suite) | C | 30 | 0 | 0 | `2026-12-30T10:01:27Z` |
+| [`baremetal-raw-sd-spi-driver`](https://github.com/sherifred-singh/baremetal-raw-sd-spi-driver) | C | 8 | 0 | 0 | `2026-12-30T10:01:24Z` |
+| [`stm32f446re-can-dual-ecu-diagnostics`](https://github.com/sherifred-singh/stm32f446re-can-dual-ecu-diagnostics) | C | 199 | 0 | 0 | `2026-12-30T10:01:22Z` |
+| [`stm32f446re-freertos-pump-controller`](https://github.com/sherifred-singh/stm32f446re-freertos-pump-controller) | C | 385 | 0 | 0 | `2026-12-30T10:01:15Z` |
+| [`bbb-industrial-modbus-mqtt-gateway`](https://github.com/sherifred-singh/bbb-industrial-modbus-mqtt-gateway) | C | 2,691 | 0 | 0 | `2026-12-30T10:01:07Z` |
 | [`stm32-failsafe-iap-bootloader`](https://github.com/sherifred-singh/stm32-failsafe-iap-bootloader) | C | 40 | 0 | 0 | `2026-12-21T05:40:56Z` |
 | [`automotive-tft-cluster`](https://github.com/sherifred-singh/automotive-tft-cluster) | C | 1,665 | 1 | 2 | `2026-12-21T05:40:50Z` |
 | [`linux-telemetry-char-driver`](https://github.com/sherifred-singh/linux-telemetry-char-driver) | C | 37 | 0 | 0 | `2026-12-21T05:40:43Z` |
@@ -26,13 +33,6 @@
 | [`modbus-rtu-slave-c`](https://github.com/sherifred-singh/modbus-rtu-slave-c) | C | 10 | 0 | 0 | `2026-12-21T05:40:22Z` |
 | [`industrial-sensor-hal`](https://github.com/sherifred-singh/industrial-sensor-hal) | C | 10 | 0 | 0 | `2026-12-21T05:39:59Z` |
 | [`stm32-freertos-sensor-hub`](https://github.com/sherifred-singh/stm32-freertos-sensor-hub) | C | 10 | 0 | 0 | `2026-12-21T05:39:52Z` |
-| [`embedded-fsm-engine`](https://github.com/sherifred-singh/embedded-fsm-engine) | C | 10 | 0 | 0 | `2026-12-21T05:39:45Z` |
-| [`embedded-c-ring-buffer`](https://github.com/sherifred-singh/embedded-c-ring-buffer) | C | 9 | 0 | 0 | `2026-12-21T05:39:38Z` |
-| [`leetcode-solutions`](https://github.com/sherifred-singh/leetcode-solutions) | Python | 21 | 0 | 0 | `2026-12-21T05:39:31Z` |
-| [`pytest-bms-diagnostic-framework`](https://github.com/sherifred-singh/pytest-bms-diagnostic-framework) | Python | 23 | 0 | 0 | `2026-12-21T05:39:21Z` |
-| [`c-programming-interview-preparation`](https://github.com/sherifred-singh/c-programming-interview-preparation) | C | 346 | 2 | 0 | `2026-12-21T05:39:03Z` |
-| [`sherifred-singh.github.io`](https://github.com/sherifred-singh/sherifred-singh.github.io) | HTML | 604 | 0 | 0 | `2026-12-11T12:01:29Z` |
-| [`baremetal-raw-sd-spi-driver`](https://github.com/sherifred-singh/baremetal-raw-sd-spi-driver) | C | 7 | 0 | 0 | `2026-12-11T10:37:20Z` |
 
 ---
 *Generated dynamically from GitHub Users & Repositories REST API.*
